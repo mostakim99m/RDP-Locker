@@ -2,19 +2,26 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <!-- .NET Framework 4.8 is built into Windows 10/11: small exe, nothing to install -->
+    <TargetFramework>net48</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>disable</Nullable>
     <LangVersion>10</LangVersion>
     <AssemblyName>RDPLocker</AssemblyName>
     <RootNamespace>RDPLocker</RootNamespace>
+    <ApplicationManifest>..\Shared\app.manifest</ApplicationManifest>
     <ApplicationIcon>..\assets\rdplocker.ico</ApplicationIcon>
-    <Version>4.0.0</Version>
+    <Version>4.0.1</Version>
     <Product>RDP Locker</Product>
     <Company>Mostakim Alam</Company>
-    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
 
   <ItemGroup>
     <Compile Include="..\Core\*.cs" Link="Core\%(Filename)%(Extension)" />

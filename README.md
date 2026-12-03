@@ -18,6 +18,7 @@ A secure lock screen for Windows, made for Remote Desktop (RDP) sessions but jus
 ## How to use
 
 1. Download **RDPLocker-Setup-x.y.z.exe** from Releases and run it (no admin rights needed).
+   It runs on the .NET Framework 4.8 that is built into Windows 10/11, so there is nothing else to install.
    Windows SmartScreen may warn because the app is not code-signed: **More info › Run anyway**.
 2. On first start, create an **unlock** password and a different **panic** password (at least 6 characters each).
 3. Turn on **Start with Windows** from the tray menu.
@@ -31,9 +32,9 @@ Note: like any app, RDP Locker can't block Ctrl+Alt+Del. If it is force-closed w
 
 - **On GitHub:** Actions › **Build Windows** › **Run workflow**. The Setup .exe and portable zip appear under the run's Artifacts and, with *Publish a Release* ticked, as a Release. Pushing a tag like `v4.0.1` does the same.
   The version comes from `<Version>` in `RDPLocker/RDPLocker.csproj`.
-- **On your PC:** install the .NET 8 SDK (`winget install Microsoft.DotNet.SDK.8`) and double-click `build.bat`. It runs the core tests and builds `dist\RDPLocker\RDPLocker.exe` (`build.bat selfcontained` for an exe that runs without .NET installed).
+- **On your PC:** install the .NET SDK (`winget install Microsoft.DotNet.SDK.8`) and double-click `build.bat`. It runs the core tests and builds `dist\RDPLocker\RDPLocker.exe`.
 
-Built with C# / .NET 8 (WinForms).
+Built with C# / .NET Framework 4.8 (WinForms).
 
 ## Privacy
 
