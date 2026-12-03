@@ -35,6 +35,8 @@ Requires Windows 10 or 11 (uses the built-in .NET Framework 4.8). Settings are s
 
 Run **Actions › Build Windows › Run workflow** to build the installer and portable zip and publish a release (version from `RDPLocker/RDPLocker.csproj`). To build locally, install the .NET SDK and run `build.bat`.
 
+You can also upload a `.zip` of the updated source to the repo root (**Add file › Upload files**): it is unpacked into the repo, built and released automatically. Bump the version first.
+
 ---
 
 Developed by **Mostakim Alam**
