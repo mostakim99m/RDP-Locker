@@ -13,7 +13,7 @@
     <RootNamespace>RDPLocker</RootNamespace>
     <ApplicationManifest>..\Shared\app.manifest</ApplicationManifest>
     <ApplicationIcon>..\assets\rdplocker.ico</ApplicationIcon>
-    <Version>4.0.1</Version>
+    <Version>4.0.2</Version>
     <Product>RDP Locker</Product>
     <Company>Mostakim Alam</Company>
     <PlatformTarget>x64</PlatformTarget>

@@ -229,7 +229,7 @@ namespace RDPLocker
             Label CardLabel(string t, Font f, Color c, int y, int h)
             {
                 var l = new Label { Text = t, Font = f, ForeColor = c, AutoSize = false, TextAlign = ContentAlignment.MiddleCenter,
-                                    Bounds = new Rectangle(1, y, 438, h) };
+                                    Bounds = new Rectangle(6, y, 428, h) };   // inset so labels never paint over the 1 px border
                 card.Controls.Add(l);
                 return l;
             }
