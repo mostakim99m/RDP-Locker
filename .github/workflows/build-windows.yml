@@ -145,11 +145,13 @@ jobs:
           name: RDP Locker ${{ steps.ver.outputs.version }}
           overwrite_files: true
           body: |
-            **RDPLocker-Setup-${{ steps.ver.outputs.version }}.exe** - installer (no admin rights needed).
-            **RDPLocker-Portable-${{ steps.ver.outputs.version }}.zip** - unzip anywhere and run `RDPLocker\RDPLocker.exe`.
+            A secure lock screen for Remote Desktop and local Windows sessions.
 
-            Runs on Windows 10/11 with the .NET Framework 4.8 that is already built in - nothing else to install.
-            Windows SmartScreen may warn because the app is not code-signed: *More info > Run anyway*.
+            - **RDPLocker-Setup-${{ steps.ver.outputs.version }}.exe** — installer (no admin rights needed).
+            - **RDPLocker-Portable-${{ steps.ver.outputs.version }}.zip** — unzip anywhere and run `RDPLocker\RDPLocker.exe`.
+
+            Runs on Windows 10/11 with the .NET Framework 4.8 that is already built in — nothing else to install.
+            Windows SmartScreen may warn because the app is not code-signed: *More info › Run anyway*.
           files: |
             dist/RDPLocker-Setup-*.exe
             dist/RDPLocker-Portable-*.zip
