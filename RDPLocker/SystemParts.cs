@@ -16,7 +16,7 @@ namespace RDPLocker
     static class AppInfo
     {
         public const string Name = "RDP Locker";
-        public const string Version = "4.0";
+        public const string Version = "4.1";
         public const string Developer = "Mostakim Alam";
         public const int MinPasswordLength = 6;
         public const int MaxAttempts = 5;
